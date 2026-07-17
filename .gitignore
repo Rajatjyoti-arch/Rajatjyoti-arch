@@ -1,0 +1,9 @@
+comapre.md
+memory.md
+image.png
+*.png
+*.jpg
+*.jpeg
+*.gif
+.DS_Store
+.agents/
