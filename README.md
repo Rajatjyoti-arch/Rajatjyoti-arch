@@ -66,6 +66,7 @@
 | [**CHIP-8 CPU Emulator**](https://github.com/Rajatjyoti-arch/CHIP8) | C | Minimalist 8-bit virtual CPU emulator — full fetch-decode-execute cycle, 4KB RAM, complete instruction-set support |
 | [**My-C-Shell**](https://github.com/Rajatjyoti-arch/My-C-Shell) | C | Lightweight CLI shell for Windows — process management via `_spawnvp`, command history, and built-in commands |
 | [**Multithreaded Proxy Web Server**](https://github.com/Rajatjyoti-arch/multithreaded-proxy-web-server-in-c) | C | HTTP proxy server built from scratch with multithreaded request handling |
+| [**Python Port Scanner**](https://github.com/Rajatjyoti-arch/portscanner) | Python | Multithreaded TCP port scanner with banner grabbing, service detection, and exportable scan reports |
 | [**VANI**](https://github.com/Rajatjyoti-arch/Vani_arch) | TypeScript, React, Supabase | Zero-knowledge campus governance — anonymous but verifiable student reports with AI agents negotiating resolutions |
 | [**NexEra Learn**](https://github.com/Rajatjyoti-arch/nexera-arch) | TypeScript, React, Vite | Role-based Campus Connect platform with dedicated portals for students, faculty, and administration |
 | [**match3**](https://github.com/Rajatjyoti-arch/match3) | C, Raylib | A match-3 puzzle game built with Raylib — because systems programmers need fun too |
