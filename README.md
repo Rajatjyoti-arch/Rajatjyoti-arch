@@ -24,7 +24,7 @@
 # B.Tech CSE (Cybersecurity) @ Central University of Jammu | SGPA 8.36
 # Research Intern @ IIT Delhi — Gaussian Process Regression
 
-alias me="systems hacker · CTF player · builder of things that segfault"
+alias me="chown -R rajat:root /sys/kernel"
 export STACK=("C" "raw sockets" "Linux internals" "caffeine")
 export ASK="C internals, Linux, CTFs, or why Rust > everything"
 
