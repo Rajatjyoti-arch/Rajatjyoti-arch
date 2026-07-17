@@ -26,7 +26,7 @@
 
 alias me="chown -R rajat:root /sys/kernel"
 export STACK=("Rust" "DSPy" "GPR" "Arch")
-export ASK="C internals, Linux, CTFs, or why Rust > everything"
+export ASK="buffer overflows, socket sniffing, or why Rust > everything"
 
 # currently loading...
 todo=("C++" "Rust" "Embeddings" "GPR research")
