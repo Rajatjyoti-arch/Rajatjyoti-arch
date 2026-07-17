@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003D3D,100:00D4AA&height=220&section=header&text=Rajatjyoti%20Biswas&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Systems%20%7C%20Security%20%7C%20Machine%20Learning&descSize=18&descColor=00BCD4&descAlignY=55&animation=twinkling" width="100%" />
 
 <a href="https://github.com/Rajatjyoti-arch">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=00D4AA&center=true&vCenter=true&width=650&lines=B.Tech+CSE+%28Cybersecurity%29+%40+Central+University+of+Jammu;Research+Intern+%40+IIT+Delhi;Building+systems+from+the+ground+up+in+C" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=00D4AA&center=true&vCenter=true&width=750&lines=B%2ETech+CSE+%28Cybersecurity%29+%40+Central+University+of+Jammu;Research+Intern+%40+IIT+Delhi;Building+systems+from+the+ground+up+in+C" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -43,7 +43,7 @@
 
 **Languages**
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
 **Web**
 
