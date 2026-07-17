@@ -16,25 +16,55 @@
 
 ---
 
-## 🧠 About Me
+## `$ whoami`
 
-- 🔭 Currently working on **ML modeling (Gaussian Process Regression) for heavy metal adsorption systems** as a Research Intern at **IIT Delhi**
-- 🎓 First-year **B.Tech CSE (Cybersecurity)** student at Central University of Jammu (SGPA 8.36)
-- 🛡️ Into low-level systems programming, Linux internals, and network security
-- ⚔️ Active in CTFs and hackathons — multiple podium finishes
-- 📜 NPTEL certified in **Computer Networks & IP** (IIT KGP), **Problem Solving in C** (IIT KGP), **Linux OS & Bash** (IIT Bombay)
-- 💬 Ask me about: C systems programming, Linux, or CTF writeups
-- ⚡ Fun fact: I'm running GNOME *and* KDE side-by-side on the same Linux install, just because I can
+```rust
+// rajat.rs — do not compile. will mass segfault your expectations.
 
----
+pub struct Rajat;
 
-## 📡 Currently Learning
+impl Rajat {
+    pub const DEGREE: &str = "B.Tech CSE (Cybersecurity) @ Central University of Jammu";
+    pub const SGPA: f32 = 8.36;
 
-```
-🔧 Kernel module development & Linux internals
-🔓 Binary exploitation & reverse engineering
-📊 Gaussian Process Regression (ongoing IIT Delhi research)
-🌐 Advanced networking — protocol analysis & packet crafting
+    /// currently on a research mission at IIT Delhi
+    pub fn research(&self) -> &str {
+        "Gaussian Process Regression → predicting heavy metal adsorption systems"
+    }
+
+    /// things I mass produce
+    pub fn builds_with(&self) -> [&str; 4] {
+        ["C", "raw sockets", "Linux internals", "sleep deprivation"]
+    }
+
+    /// what I'm grinding this semester
+    pub fn currently_loading(&self) -> ! {
+        todo!("kernel modules · binary exploitation · packet crafting · GPR research")
+    }
+
+    /// certified by people smarter than me
+    pub fn certs(&self) -> Vec<&str> {
+        vec![
+            "Computer Networks & IP — IIT Kharagpur",
+            "Problem Solving in C — IIT Kharagpur",
+            "Linux & Bash Scripting — IIT Bombay",
+        ]
+    }
+
+    pub fn ask_me_about() -> &'static str {
+        "C internals, Linux, CTF writeups, or why Rust > everything"
+    }
+}
+
+impl Drop for Rajat {
+    fn drop(&mut self) {
+        // can't drop — GNOME and KDE are fighting over the destructor
+        unreachable!("still running two DEs. chaos is a feature, not a bug.")
+    }
+}
+
+// $ cargo run --release
+// Status: caffeinated ☕ · compiling · probably in a CTF right now
 ```
 
 ---
@@ -79,11 +109,28 @@
 
 ## 🏆 Achievements
 
-<div align="center">
-
-🥉 **3rd place** — STACK SCRAMBLE Hackathon (GDG, CUJ) &nbsp;&nbsp;|&nbsp;&nbsp; 🏅 **4th place** — Hack-a-Way v2.0 CTF (Cyber CUJ) &nbsp;&nbsp;|&nbsp;&nbsp; 🥉 **3rd place** — Innowave Startup Pitch (IIT Roorkee)
-
-</div>
+<table>
+<tr>
+<td align="center" width="270">
+<h3>🥉</h3>
+<b>3rd place</b><br/>
+STACK SCRAMBLE Hackathon<br/>
+<sub>GDG · CUJ</sub>
+</td>
+<td align="center" width="270">
+<h3>🏅</h3>
+<b>4th place</b><br/>
+Hack-a-Way v2.0 CTF<br/>
+<sub>Cyber CUJ</sub>
+</td>
+<td align="center" width="270">
+<h3>🥉</h3>
+<b>3rd place</b><br/>
+Innowave Startup Pitch<br/>
+<sub>IIT Roorkee</sub>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -111,9 +158,12 @@
 
 ---
 
-## 📫 Connect
-
 <div align="center">
+
+### ⚡ Currently accepting pull requests on life
+
+*Down for systems hacking, CTF squads, research collabs, or security internships*
+*If it runs on a kernel, I'm interested.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajatjyoti-biswas)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajatb.0307@gmail.com)
