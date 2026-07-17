@@ -29,7 +29,7 @@ export STACK=("C" "raw sockets" "Linux internals" "caffeine")
 export ASK="C internals, Linux, CTFs, or why Rust > everything"
 
 # currently loading...
-todo=("kernel modules" "binary exploitation" "packet crafting" "GPR research")
+todo=("C++" "Rust" "AI & RAG" "GPR research")
 
 # certified by people smarter than me
 certs=("Networks — IIT KGP" "C — IIT KGP" "Linux & Bash — IIT Bombay")
