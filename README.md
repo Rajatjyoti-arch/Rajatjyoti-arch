@@ -25,7 +25,7 @@
 # Research Intern @ IIT Delhi — Gaussian Process Regression
 
 alias me="chown -R rajat:root /sys/kernel"
-export STACK=("C" "raw sockets" "Linux internals" "caffeine")
+export STACK=("Rust" "DSPy" "GPR" "Arch")
 export ASK="C internals, Linux, CTFs, or why Rust > everything"
 
 # currently loading...
