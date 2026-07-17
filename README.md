@@ -18,53 +18,24 @@
 
 ## `$ whoami`
 
-```rust
-// rajat.rs — do not compile. will mass segfault your expectations.
+```bash
+#!/usr/bin/env rajat
 
-pub struct Rajat;
+# B.Tech CSE (Cybersecurity) @ Central University of Jammu | SGPA 8.36
+# Research Intern @ IIT Delhi — Gaussian Process Regression
 
-impl Rajat {
-    pub const DEGREE: &str = "B.Tech CSE (Cybersecurity) @ Central University of Jammu";
-    pub const SGPA: f32 = 8.36;
+alias me="systems hacker · CTF player · builder of things that segfault"
+export STACK=("C" "raw sockets" "Linux internals" "caffeine")
+export ASK="C internals, Linux, CTFs, or why Rust > everything"
 
-    /// currently on a research mission at IIT Delhi
-    pub fn research(&self) -> &str {
-        "Gaussian Process Regression → predicting heavy metal adsorption systems"
-    }
+# currently loading...
+todo=("kernel modules" "binary exploitation" "packet crafting" "GPR research")
 
-    /// things I mass produce
-    pub fn builds_with(&self) -> [&str; 4] {
-        ["C", "raw sockets", "Linux internals", "sleep deprivation"]
-    }
+# certified by people smarter than me
+certs=("Networks — IIT KGP" "C — IIT KGP" "Linux & Bash — IIT Bombay")
 
-    /// what I'm grinding this semester
-    pub fn currently_loading(&self) -> ! {
-        todo!("kernel modules · binary exploitation · packet crafting · GPR research")
-    }
-
-    /// certified by people smarter than me
-    pub fn certs(&self) -> Vec<&str> {
-        vec![
-            "Computer Networks & IP — IIT Kharagpur",
-            "Problem Solving in C — IIT Kharagpur",
-            "Linux & Bash Scripting — IIT Bombay",
-        ]
-    }
-
-    pub fn ask_me_about() -> &'static str {
-        "C internals, Linux, CTF writeups, or why Rust > everything"
-    }
-}
-
-impl Drop for Rajat {
-    fn drop(&mut self) {
-        // can't drop — GNOME and KDE are fighting over the destructor
-        unreachable!("still running two DEs. chaos is a feature, not a bug.")
-    }
-}
-
-// $ cargo run --release
-// Status: caffeinated ☕ · compiling · probably in a CTF right now
+echo "running GNOME and KDE simultaneously. chaos is a feature, not a bug."
+# status: caffeinated ☕ · compiling · probably in a CTF right now
 ```
 
 ---
