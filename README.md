@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003D3D,100:00D4AA&height=220&section=header&text=Rajatjyoti%20Biswas&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Systems%20%7C%20Security%20%7C%20Machine%20Learning&descSize=18&descColor=00BCD4&descAlignY=55&animation=twinkling" width="100%" />
 
 <a href="https://github.com/Rajatjyoti-arch">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=00D4AA&center=true&vCenter=true&width=750&lines=B%2ETech+CSE+%28Cybersecurity%29+%40+Central+University+of+Jammu;Research+Intern+%40+IIT+Delhi;Building+systems+from+the+ground+up+in+C" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=00D4AA&center=true&vCenter=true&width=750&lines=B%2ETech+CSE+%28Cybersecurity%29+%40+Central+University+of+Jammu;Research+Intern+%40+IIT+Delhi;Building+systems+from+the+ground+up" alt="Typing SVG" />
 </a>
 
 <br/>
