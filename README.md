@@ -21,7 +21,7 @@
 ```bash
 #!/usr/bin/env rajat
 
-# B.Tech CSE (Cybersecurity) @ Central University of Jammu | SGPA 8.36
+# B.Tech CSE (Cybersecurity) @ Central University of Jammu 
 # Research Intern @ IIT Delhi — Gaussian Process Regression
 
 alias me="chown -R rajat:root /sys/kernel"
