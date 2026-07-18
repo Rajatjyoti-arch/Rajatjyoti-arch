@@ -34,7 +34,7 @@ todo=("C++" "Rust" "Embeddings" "GPR research")
 # certified by people smarter than me
 certs=("Networks — IIT KGP" "C — IIT KGP" "Linux & Bash — IIT Bombay")
 
-echo "running GNOME and KDE simultaneously. chaos is a feature, not a bug."
+echo "runs on my machine. your machine is the bug."
 # status: caffeinated ☕ · compiling · probably in a CTF right now
 ```
 
