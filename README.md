@@ -7,12 +7,24 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rajatjyoti-arch"><img src="https://www.gitskins.com/api/section/stats?username=rajatjyoti-arch&theme=github-dark&mode=dark" alt="rajatjyoti-arch's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=rajatjyoti-arch&theme=nightowl&hide_border=true&cache_seconds=86400" alt="rajatjyoti-arch's GitHub Streak" width="49%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Rajatjyoti-arch&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Rajatjyoti-arch&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=0969DA&icon_color=0969DA&text_color=24292F&ring_color=0969DA" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Rajatjyoti-arch&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF" alt="Rajatjyoti-arch's GitHub Stats" width="48%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rajatjyoti-arch&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E&stroke=30363D&cache_seconds=86400" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=rajatjyoti-arch&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakLabel=0969DA&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&stroke=D0D7DE&cache_seconds=86400" />
+    <img src="https://streak-stats.demolab.com/?user=rajatjyoti-arch&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E&stroke=30363D&cache_seconds=86400" alt="Rajatjyoti-arch's GitHub Streak" width="48%" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=rajatjyoti-arch&theme=github-dark&mode=dark" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajatjyoti-arch&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajatjyoti-arch&layout=compact&hide_border=true&bg_color=00000000&title_color=0969DA&text_color=24292F" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajatjyoti-arch&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+  </picture>
 </p>
 
 ## 🛠️ Languages & Tools
