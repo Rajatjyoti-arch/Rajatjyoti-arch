@@ -14,9 +14,6 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=rajatjyoti-arch&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=rajatjyoti-arch&theme=github-dark&mode=dark" alt="rajatjyoti-arch's Activity Graph" />
-</p>
 
 ## 🛠️ Languages & Tools
 
@@ -101,15 +98,3 @@
 
 ## 🔗 Connect with Me
 <p align="center"><a href="https://www.linkedin.com/in/rajatjyoti-biswas-01353b367/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" /></a> &nbsp; <a href="mailto:rajatb.0307@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" /></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/output/github-snake-dark.svg" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Rajatjyoti Biswas · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rajatjyoti-arch">GitSkins</a></sub></p>
