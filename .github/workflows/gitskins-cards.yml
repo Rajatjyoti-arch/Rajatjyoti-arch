@@ -1,0 +1,62 @@
+name: Refresh GitSkins Cards
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout assets branch
+        uses: actions/checkout@v4
+        with:
+          ref: assets
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Fetch and strip neon background from GitSkins SVGs
+        run: |
+          python3 - <<'EOF'
+          import re
+          import urllib.request
+
+          def strip_neon_bg(svg: str, mode: str) -> str:
+              svg = re.sub(r'\s*<linearGradient id="[^"]*-bg"[\s\S]*?</linearGradient>', "", svg)
+              svg = re.sub(r'\s*<radialGradient id="[^"]*-orb-\d+"[\s\S]*?</radialGradient>', "", svg)
+              svg = re.sub(r'\s*<rect[^>]*fill="url\(#[^)]*-bg\)"[^>]*/>', "", svg)
+              svg = re.sub(r'\s*<ellipse class="aura-orb-[^"]*"[^>]*/>', "", svg)
+              svg = svg.replace('fill="rgba(8,8,12,0.5)"', 'fill="none"')
+              if mode == "light":
+                  svg = svg.replace('fill="#ffffff"', 'fill="none"')
+                  svg = svg.replace('fill="rgba(255,255,255,0.12)"', 'fill="rgba(15,23,42,0.12)"')
+                  svg = svg.replace('fill="rgba(255,255,255,0.1)"', 'fill="rgba(15,23,42,0.1)"')
+              return svg
+
+          user = "${{ github.repository_owner }}".lower()
+          for sec in ["stats", "stack"]:
+              for mode in ["dark", "light"]:
+                  url = f"https://www.gitskins.com/api/section/{sec}?username={user}&theme=github-dark&mode={mode}"
+                  req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                  raw = urllib.request.urlopen(req, timeout=20).read().decode("utf-8")
+                  clean = strip_neon_bg(raw, mode)
+                  with open(f"gitskins-{sec}-{mode}.svg", "w", encoding="utf-8") as f:
+                      f.write(clean)
+          EOF
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gitskins-stats-dark.svg gitskins-stats-light.svg gitskins-stack-dark.svg gitskins-stack-light.svg
+          if git diff --cached --quiet; then
+            echo "No changes to GitSkins SVGs."
+          else
+            git commit -m "Refresh transparent GitSkins SVGs"
+            git push origin assets
+          fi
