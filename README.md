@@ -1,148 +1,115 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Rajatjyoti Biswas</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003D3D,100:00D4AA&height=220&section=header&text=Rajatjyoti%20Biswas&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Systems%20%7C%20Security%20%7C%20Machine%20Learning&descSize=18&descColor=00BCD4&descAlignY=55&animation=twinkling" width="100%" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<a href="https://github.com/Rajatjyoti-arch">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=00D4AA&center=true&vCenter=true&width=750&lines=B%2ETech+CSE+%28Cybersecurity%29+%40+Central+University+of+Jammu;Research+Intern+%40+IIT+Delhi;Building+systems+from+the+ground+up" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Rajatjyoti-arch&color=00D4AA&style=flat&label=Profile+Views)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajatjyoti-biswas)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:rajatb.0307@gmail.com)
-
-</div>
-
----
-
-## `$ whoami`
-
-```bash
-#!/usr/bin/env rajat
-
-# B.Tech CSE (Cybersecurity) @ Central University of Jammu 
-# Research Intern @ IIT Delhi — Gaussian Process Regression
-
-alias me="chown -R rajat:root /sys/kernel"
-export STACK=("Rust" "DSPy" "GPR" "Arch")
-export ASK="buffer overflows, socket sniffing, or why Rust > everything"
-
-# currently loading...
-todo=("C++" "Rust" "Embeddings" "GPR research")
-
-# certified by people smarter than me
-certs=("Networks — IIT KGP" "C — IIT KGP" "Linux & Bash — IIT Bombay")
-
-echo "runs on my machine. your machine is the bug."
-# status: caffeinated ☕ · compiling · probably in a CTF right now
-```
-
----
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-**Web**
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-**Security & Networking**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-black?style=for-the-badge&logoColor=white)
-
-**Tools & Platforms**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GCP](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Stack | Description |
-|---|---|---|
-| [**CHIP-8 CPU Emulator**](https://github.com/Rajatjyoti-arch/CHIP8) | C | Minimalist 8-bit virtual CPU emulator — full fetch-decode-execute cycle, 4KB RAM, complete instruction-set support |
-| [**My-C-Shell**](https://github.com/Rajatjyoti-arch/My-C-Shell) | C | Lightweight CLI shell for Windows — process management via `_spawnvp`, command history, and built-in commands |
-| [**Multithreaded Proxy Web Server**](https://github.com/Rajatjyoti-arch/multithreaded-proxy-web-server-in-c) | C | HTTP proxy server built from scratch with multithreaded request handling |
-| [**Python Port Scanner**](https://github.com/Rajatjyoti-arch/portscanner) | Python | Multithreaded TCP port scanner with banner grabbing, service detection, and exportable scan reports |
-| [**VANI**](https://github.com/Rajatjyoti-arch/Vani_arch) | TypeScript, React, Supabase | Zero-knowledge campus governance — anonymous but verifiable student reports with AI agents negotiating resolutions |
-| [**NexEra Learn**](https://github.com/Rajatjyoti-arch/nexera-arch) | TypeScript, React, Vite | Role-based Campus Connect platform with dedicated portals for students, faculty, and administration |
-| [**match3**](https://github.com/Rajatjyoti-arch/match3) | C, Raylib | A match-3 puzzle game built with Raylib — because systems programmers need fun too |
-
-<div align="center">
-  <a href="https://github.com/Rajatjyoti-arch?tab=repositories"><i>See all repositories →</i></a>
-</div>
-
----
-
-## 🏆 Achievements
-
-<table>
-<tr>
-<td align="center" width="270">
-<h3>🥉</h3>
-<b>3rd place</b><br/>
-STACK SCRAMBLE Hackathon<br/>
-<sub>GDG · CUJ</sub>
-</td>
-<td align="center" width="270">
-<h3>🏅</h3>
-<b>4th place</b><br/>
-Hack-a-Way v2.0 CTF<br/>
-<sub>Cyber CUJ</sub>
-</td>
-<td align="center" width="270">
-<h3>🥉</h3>
-<b>3rd place</b><br/>
-Innowave Startup Pitch<br/>
-<sub>IIT Roorkee</sub>
-</td>
-</tr>
-</table>
-
----
+## 📌 About Me
+- 💡 B.Tech CSE (Cybersecurity) undergraduate at **Central University of Jammu** & ML/NLP Research Intern at **IIT Delhi** — building local AI agents, retrieval pipelines, and API security tools in **Python** and **Rust**.
 
 ## 📊 GitHub Stats
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rajatjyoti-arch"><img src="https://www.gitskins.com/api/section/stats?username=rajatjyoti-arch&theme=github-dark&mode=dark" alt="rajatjyoti-arch's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=rajatjyoti-arch&theme=nightowl&hide_border=true&cache_seconds=86400" alt="rajatjyoti-arch's GitHub Streak" width="49%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=rajatjyoti-arch&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=rajatjyoti-arch&theme=github-dark&mode=dark" alt="rajatjyoti-arch's Activity Graph" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Rajatjyoti-arch&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D4AA&icon_color=00BCD4&text_color=C9D1D9&border_color=30363D" alt="GitHub Stats" />
+## 🛠️ Languages & Tools
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajatjyoti-arch&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D4AA&text_color=C9D1D9&border_color=30363D" alt="Top Languages" />
+> ## Programming Languages
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/rust/000000" />
+    <img src="https://cdn.simpleicons.org/rust/FFFFFF" alt="Rust" width="48" height="48" />
+  </picture>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Bash" width="48" height="48" />
+</p>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rajatjyoti-arch&hide_border=true&background=0D1117&stroke=30363D&ring=00D4AA&fire=00D4AA&currStreakLabel=00D4AA&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=6E7681" alt="GitHub Streak" />
+> ## Machine Learning & NLP
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="48" height="48" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/E70488" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/pandas/150458" />
+    <img src="https://cdn.simpleicons.org/pandas/E70488" alt="pandas" width="48" height="48" />
+  </picture>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" />
+</p>
+<p align="center"><sub>XGBoost · CatBoost · MLP · NLTK · TF-IDF · Cross-Validation</sub></p>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Rajatjyoti-arch&theme=algolia&no-frame=true&column=4&margin-w=15&margin-h=15&no-bg=true" alt="Trophies" />
+> ## Agentic AI
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/langgraph/7FC8FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/langgraph/1C3C3C" />
+    <img src="https://cdn.simpleicons.org/langgraph/7FC8FF" alt="LangGraph" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/ollama/000000" />
+    <img src="https://cdn.simpleicons.org/ollama/FFFFFF" alt="Ollama" width="48" height="48" />
+  </picture>
+  <img src="https://cdn.simpleicons.org/vllm" alt="vLLM" width="48" height="48" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/modelcontextprotocol/FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/modelcontextprotocol/000000" />
+    <img src="https://cdn.simpleicons.org/modelcontextprotocol/FFFFFF" alt="Model Context Protocol" width="48" height="48" />
+  </picture>
+</p>
+<p align="center"><sub>RAG · ChromaDB · Tool Calling · Recovery Loops · Guardrails · Agent Evaluation</sub></p>
 
-<br/>
+> ## Backend & Systems
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tokio/FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/tokio/000000" />
+    <img src="https://cdn.simpleicons.org/tokio/FFFFFF" alt="Tokio" width="48" height="48" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/apachekafka/FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/apachekafka/231F20" />
+    <img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" alt="Apache Kafka" width="48" height="48" />
+  </picture>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" />
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" />
+</p>
+<p align="center"><sub>REST APIs · Server-Sent Events (SSE)</sub></p>
+
+> ## Security
+<p align="center">
+  <img src="https://cdn.simpleicons.org/burpsuite/FF6633" alt="Burp Suite" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" width="48" height="48" />
+</p>
+<p align="center"><sub>Nmap · API Security Testing · BOLA/IDOR · Bubblewrap Sandboxing</sub></p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/rajatjyoti-biswas-01353b367/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" /></a> &nbsp; <a href="mailto:rajatb.0307@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" /></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/output/github-snake.svg" />
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/output/github-snake-dark.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/output/github-snake-dark.svg" />
 </picture>
 
-</div>
-
----
-
 <div align="center">
-
-### ⚡ Currently accepting pull requests on life
-
-*Down for systems hacking, CTF squads, research collabs, or security internships*
-*If it runs on a kernel, I'm interested.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajatjyoti-biswas)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajatb.0307@gmail.com)
-
+  <!---->
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003D3D,100:00D4AA&height=120&section=footer" width="100%" />
-
-<div align="center">
-<sub>Built with ☕, C, and two desktop environments fighting for control.</sub>
-</div>
+<p align="center"><sub>Rajatjyoti Biswas · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rajatjyoti-arch">GitSkins</a></sub></p>
