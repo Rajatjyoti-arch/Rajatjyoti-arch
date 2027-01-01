@@ -1,10 +1,29 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" alt="" height="40" /> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/title-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/title-light.svg" alt="Hey, I'm Rajatjyoti Biswas" /></picture></h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/assets/skyline-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/assets/skyline-light.svg" alt="Rajatjyoti Biswas, building local AI agents, retrieval pipelines and API security tools. A pixel-art town under the Trikuta peaks, with someone in a red hoodie coding on a rooftop." width="100%" /></picture>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel art of a person at a cluttered desk beside a glowing blue monitor" width="100%" />
+<p align="center"><sub>This town is my last year on GitHub. Each building is a week and each lit window is a day I contributed. It is redrawn daily, and GitHub's light theme turns night to sunset.</sub></p>
 
 ## About me
 
-B.Tech CSE (Cybersecurity) undergraduate at **Central University of Jammu** & ML/NLP Research Intern at **IIT Delhi** — building local AI agents, retrieval pipelines, and API security tools in **Python** and **Rust**.
+B.Tech CSE (Cybersecurity) undergraduate at **Central University of Jammu** and former ML/NLP summer research intern at **IIT Delhi**. I build local AI agents, retrieval pipelines, and API security tools in **Python** and **Rust**.
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rajatjyoti-arch/railway-ticketing-platform"><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/railway-ticketing-platform/main/docs/images/ticket.png" alt="Railpass: a booked test ticket beside a 3D coach with the passengers' seats lit" width="100%" /></a>
+<h3><a href="https://github.com/Rajatjyoti-arch/railway-ticketing-platform">Railpass</a></h3>
+A full train-booking site in Rust and React, with 9,883 real Indian stations. Fair queues handle the rush, and PostgreSQL makes sure one seat never has two owners. A test project, not connected to IRCTC.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Rajatjyoti-arch/vaidh"><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/vaidh/main/docs/images/answer.png" alt="Vaidh: a red thread links a claim in an answer to the exact sentence in a court judgment" width="100%" /></a>
+<h3><a href="https://github.com/Rajatjyoti-arch/vaidh">Vaidh</a></h3>
+A legal assistant that links each claim to the exact sentence behind it, and acts only after a person approves. With its checks, a small 20B model solved 9 of 12 unseen cases, up from 1.
+</td>
+</tr>
+</table>
+
+**[Agentic Harness](https://github.com/Rajatjyoti-arch/agentic-harness)** is a Rust runtime that lets a local model repair failing code inside a sandbox, then reruns the original tests to check the fix.
 
 ## Languages & tools
 
@@ -26,7 +45,7 @@ B.Tech CSE (Cybersecurity) undergraduate at **Central University of Jammu** & ML
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/scikitlearn-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/scikitlearn-light.svg" alt="scikit-learn" height="34" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/pandas-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/pandas-light.svg" alt="pandas" height="34" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/numpy-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/numpy-light.svg" alt="NumPy" height="34" /></picture>
-  <br /><sub>XGBoost · CatBoost · MLP · NLTK · TF-IDF · Cross-Validation</sub>
+  <br /><sub>XGBoost · CatBoost · MLP · NLTK · Sentence Transformers · TF-IDF · Cross-Validation</sub>
 </p>
 
 ### Agentic AI
@@ -38,18 +57,35 @@ B.Tech CSE (Cybersecurity) undergraduate at **Central University of Jammu** & ML
   <br /><sub>RAG · ChromaDB · Tool Calling · Recovery Loops · Guardrails · Agent Evaluation</sub>
 </p>
 
-### Backend & systems
+### Backend & data
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/fastapi-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/fastapi-light.svg" alt="FastAPI" height="34" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/tokio-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/tokio-light.svg" alt="Tokio" height="34" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/apachekafka-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/apachekafka-light.svg" alt="Apache Kafka" height="34" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/redis-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/redis-light.svg" alt="Redis" height="34" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/postgresql-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/postgresql-light.svg" alt="PostgreSQL" height="34" /></picture>
+  <br /><sub>Axum · REST APIs · Server-Sent Events (SSE)</sub>
+</p>
+
+### Infrastructure
+<p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/docker-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/docker-light.svg" alt="Docker" height="34" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/kubernetes-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/kubernetes-light.svg" alt="Kubernetes" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/terraform-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/terraform-light.svg" alt="Terraform" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/githubactions-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/githubactions-light.svg" alt="GitHub Actions" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/prometheus-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/prometheus-light.svg" alt="Prometheus" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/grafana-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/grafana-light.svg" alt="Grafana" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/opentelemetry-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/opentelemetry-light.svg" alt="OpenTelemetry" height="34" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/git-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/git-light.svg" alt="Git" height="34" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/linux-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/linux-light.svg" alt="Linux" height="34" /></picture>
-  <br /><sub>REST APIs · Server-Sent Events (SSE)</sub>
+  <br /><sub>k6 load testing</sub>
+</p>
+
+### Web
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/react-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/react-light.svg" alt="React" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/threedotjs-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/threedotjs-light.svg" alt="Three.js" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/vite-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/vite-light.svg" alt="Vite" height="34" /></picture>
 </p>
 
 ### Security
