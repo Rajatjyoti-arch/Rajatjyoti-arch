@@ -1,4 +1,4 @@
-// Draws the README's pixel-lettered title and tool chips into assets/.
+// Draws the README's tool chips into assets/chips/.
 // To add a tool: add a line to CHIPS, then from the repo root run
 //   npm i --no-save simple-icons opentype.js wawoff2 @fontsource/departure-mono
 //   node scripts/make-chips.mjs
@@ -47,6 +47,14 @@ const CHIPS = {
   kubernetes: ['Kubernetes', '#6a95f5', '#326ce5'],
   git: ['Git', '#f05032', '#d93f22'],
   linux: ['Linux', '#fcc624', '#9a7400'],
+  githubactions: ['GitHub Actions', '#4f9bff', '#1f6fd6'],
+  terraform: ['Terraform', '#a47be0', '#6f42b8'],
+  prometheus: ['Prometheus', '#f0714b', '#cf4420'],
+  grafana: ['Grafana', '#f7933f', '#d9660a'],
+  opentelemetry: ['OpenTelemetry', '#f5b83d', '#9a6b00'],
+  react: ['React', '#61dafb', '#087ea4'],
+  threedotjs: ['Three.js'],
+  vite: ['Vite', '#9a7bff', '#6a3ff0'],
   burpsuite: ['Burp Suite', '#ff6633', '#e04e1d'],
   wireshark: ['Wireshark', '#4aa3d0', '#1679a7'],
   linkedin: ['LinkedIn', '#4a9be8', '#0a66c2'],
@@ -80,16 +88,4 @@ for (const [slug, [label, onDark, onLight]] of Object.entries(CHIPS)) {
       + `<path fill="${icon}" transform="translate(12 9) scale(${+(ICON / 24).toFixed(4)})" d="${iconPath(slug)}"/>`
       + `<path fill="${c.text}" d="${text}"/></svg>\n`);
   }
-}
-
-const title = "Hey, I'm Rajatjyoti Biswas";
-const split = "Hey, I'm ";
-const big = 33;
-const lead = font.getAdvanceWidth(split, big);
-const tw = Math.ceil(font.getAdvanceWidth(title, big));
-for (const [theme, [soft, strong]] of Object.entries({ dark: ['#8fa9a2', '#a5ecd0'], light: ['#5c736c', '#0d6b52'] })) {
-  fs.writeFileSync(`assets/title-${theme}.svg`,
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${tw}" height="44" viewBox="0 0 ${tw} 44" role="img" aria-label="${title}">`
-    + `<path fill="${soft}" d="${font.getPath(split, 0, 33, big).toPathData(1)}"/>`
-    + `<path fill="${strong}" d="${font.getPath(title.slice(split.length), lead, 33, big).toPathData(1)}"/></svg>\n`);
 }
