@@ -1,4 +1,4 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" alt="" height="40" /> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg" /><img src="assets/title-light.svg" alt="Hey, I'm Rajatjyoti Biswas" /></picture></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" alt="" height="40" /> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/title-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/title-light.svg" alt="Hey, I'm Rajatjyoti Biswas" /></picture></h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel art of a person at a cluttered desk beside a glowing blue monitor" width="100%" />
 
@@ -10,52 +10,52 @@ B.Tech CSE (Cybersecurity) undergraduate at **Central University of Jammu** & ML
 
 ### Programming languages
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/python-dark.svg" /><img src="assets/chips/python-light.svg" alt="Python" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/cplusplus-dark.svg" /><img src="assets/chips/cplusplus-light.svg" alt="C++" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/c-dark.svg" /><img src="assets/chips/c-light.svg" alt="C" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/rust-dark.svg" /><img src="assets/chips/rust-light.svg" alt="Rust" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/go-dark.svg" /><img src="assets/chips/go-light.svg" alt="Go" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/r-dark.svg" /><img src="assets/chips/r-light.svg" alt="R" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/javascript-dark.svg" /><img src="assets/chips/javascript-light.svg" alt="JavaScript" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/typescript-dark.svg" /><img src="assets/chips/typescript-light.svg" alt="TypeScript" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/gnubash-dark.svg" /><img src="assets/chips/gnubash-light.svg" alt="Bash" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/python-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/python-light.svg" alt="Python" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/cplusplus-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/cplusplus-light.svg" alt="C++" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/c-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/c-light.svg" alt="C" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/rust-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/rust-light.svg" alt="Rust" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/go-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/go-light.svg" alt="Go" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/r-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/r-light.svg" alt="R" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/javascript-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/javascript-light.svg" alt="JavaScript" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/typescript-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/typescript-light.svg" alt="TypeScript" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/gnubash-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/gnubash-light.svg" alt="Bash" height="34" /></picture>
 </p>
 
 ### Machine learning & NLP
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/scikitlearn-dark.svg" /><img src="assets/chips/scikitlearn-light.svg" alt="scikit-learn" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/pandas-dark.svg" /><img src="assets/chips/pandas-light.svg" alt="pandas" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/numpy-dark.svg" /><img src="assets/chips/numpy-light.svg" alt="NumPy" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/scikitlearn-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/scikitlearn-light.svg" alt="scikit-learn" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/pandas-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/pandas-light.svg" alt="pandas" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/numpy-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/numpy-light.svg" alt="NumPy" height="34" /></picture>
   <br /><sub>XGBoost · CatBoost · MLP · NLTK · TF-IDF · Cross-Validation</sub>
 </p>
 
 ### Agentic AI
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/langgraph-dark.svg" /><img src="assets/chips/langgraph-light.svg" alt="LangGraph" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/ollama-dark.svg" /><img src="assets/chips/ollama-light.svg" alt="Ollama" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/vllm-dark.svg" /><img src="assets/chips/vllm-light.svg" alt="vLLM" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/modelcontextprotocol-dark.svg" /><img src="assets/chips/modelcontextprotocol-light.svg" alt="Model Context Protocol" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/langgraph-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/langgraph-light.svg" alt="LangGraph" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/ollama-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/ollama-light.svg" alt="Ollama" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/vllm-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/vllm-light.svg" alt="vLLM" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/modelcontextprotocol-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/modelcontextprotocol-light.svg" alt="Model Context Protocol" height="34" /></picture>
   <br /><sub>RAG · ChromaDB · Tool Calling · Recovery Loops · Guardrails · Agent Evaluation</sub>
 </p>
 
 ### Backend & systems
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/fastapi-dark.svg" /><img src="assets/chips/fastapi-light.svg" alt="FastAPI" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/tokio-dark.svg" /><img src="assets/chips/tokio-light.svg" alt="Tokio" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/apachekafka-dark.svg" /><img src="assets/chips/apachekafka-light.svg" alt="Apache Kafka" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/redis-dark.svg" /><img src="assets/chips/redis-light.svg" alt="Redis" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/postgresql-dark.svg" /><img src="assets/chips/postgresql-light.svg" alt="PostgreSQL" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/docker-dark.svg" /><img src="assets/chips/docker-light.svg" alt="Docker" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/kubernetes-dark.svg" /><img src="assets/chips/kubernetes-light.svg" alt="Kubernetes" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/git-dark.svg" /><img src="assets/chips/git-light.svg" alt="Git" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/linux-dark.svg" /><img src="assets/chips/linux-light.svg" alt="Linux" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/fastapi-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/fastapi-light.svg" alt="FastAPI" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/tokio-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/tokio-light.svg" alt="Tokio" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/apachekafka-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/apachekafka-light.svg" alt="Apache Kafka" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/redis-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/redis-light.svg" alt="Redis" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/postgresql-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/postgresql-light.svg" alt="PostgreSQL" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/docker-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/docker-light.svg" alt="Docker" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/kubernetes-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/kubernetes-light.svg" alt="Kubernetes" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/git-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/git-light.svg" alt="Git" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/linux-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/linux-light.svg" alt="Linux" height="34" /></picture>
   <br /><sub>REST APIs · Server-Sent Events (SSE)</sub>
 </p>
 
 ### Security
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/burpsuite-dark.svg" /><img src="assets/chips/burpsuite-light.svg" alt="Burp Suite" height="34" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/wireshark-dark.svg" /><img src="assets/chips/wireshark-light.svg" alt="Wireshark" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/burpsuite-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/burpsuite-light.svg" alt="Burp Suite" height="34" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/wireshark-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/wireshark-light.svg" alt="Wireshark" height="34" /></picture>
   <br /><sub>Nmap · API Security Testing · BOLA/IDOR · Bubblewrap Sandboxing</sub>
 </p>
 
@@ -70,6 +70,6 @@ B.Tech CSE (Cybersecurity) undergraduate at **Central University of Jammu** & ML
 ## Connect with me
 
 <p>
-  <a href="https://www.linkedin.com/in/rajatjyoti-biswas-01353b367/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/linkedin-dark.svg" /><img src="assets/chips/linkedin-light.svg" alt="LinkedIn" height="34" /></picture></a>
-  <a href="mailto:rajatb.0307@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/gmail-dark.svg" /><img src="assets/chips/gmail-light.svg" alt="Email" height="34" /></picture></a>
+  <a href="https://www.linkedin.com/in/rajatjyoti-biswas-01353b367/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/linkedin-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/linkedin-light.svg" alt="LinkedIn" height="34" /></picture></a>
+  <a href="mailto:rajatb.0307@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/gmail-dark.svg" /><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/chips/gmail-light.svg" alt="Email" height="34" /></picture></a>
 </p>
