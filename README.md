@@ -21,9 +21,19 @@ A full train-booking site in Rust and React, with 9,883 real Indian stations. Fa
 A legal assistant that links each claim to the exact sentence behind it, and acts only after a person approves. With its checks, a small 20B model solved 9 of 12 unseen cases, up from 1.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Rajatjyoti-arch/agentic-harness"><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/projects/agentic-harness.svg" alt="Agentic Harness: four failing tests, a one-line fix by Qwen3-4B, then the same four tests passing" width="100%" /></a>
+<h3><a href="https://github.com/Rajatjyoti-arch/agentic-harness">Agentic Harness</a></h3>
+A Rust runtime that lets a small local model repair failing code inside a sandbox, then reruns the original tests to check the fix. The picture replays a recorded run.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Rajatjyoti-arch/Aquanex"><img src="https://raw.githubusercontent.com/Rajatjyoti-arch/Rajatjyoti-arch/main/assets/projects/aquanex.webp" alt="Aquanex: the engineer's workspace beside a 3D pipe part it generated" width="100%" /></a>
+<h3><a href="https://github.com/Rajatjyoti-arch/Aquanex">Aquanex</a></h3>
+An AI workbench for industrial inspection that runs on a local network and produces reports, spreadsheets and CAD files. A team project for Smart India Hackathon, where I built the LangGraph agent flow, API, streaming and model gateway.
+</td>
+</tr>
 </table>
-
-**[Agentic Harness](https://github.com/Rajatjyoti-arch/agentic-harness)** is a Rust runtime that lets a local model repair failing code inside a sandbox, then reruns the original tests to check the fix.
 
 ## Languages & tools
 
